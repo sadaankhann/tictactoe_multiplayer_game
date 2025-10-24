@@ -32,7 +32,7 @@ function enableClickListeners() {
 
 }
 
-async function flicking() {
+function flicking() {
 
     let flickInterval;
 
